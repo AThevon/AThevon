@@ -1,12 +1,11 @@
-### hey, i'm adri 
+### hey, i'm adri
 
-software engineer based in toulouse, currently working on delightful UI's
+product engineer in Toulouse
+i build mobile and web apps, and i care about how interfaces feel
 
-mainly **web**
-
-currently learning **native mobile dev**
-
-i like vibing in every other tech sometimes
+- **day job**: android (kotlin, compose), on-device ml, and internal tools built on claude
+- **side projects**: [genjutsu](https://github.com/AThevon/genjutsu), a claude code plugin that strips the ai look from generated uis, with evals to check it works · [tokeneater](https://github.com/AThevon/TokenEater), a native macos app that tracks your claude and codex usage
+- **how i work**: coding agents every day, and evals to check what they ship
 
 outside of code: electric guitar, video games, and my beloved cbr650r 🏍️ 👁️o👁️
 
